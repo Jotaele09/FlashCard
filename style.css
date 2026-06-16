@@ -7,6 +7,7 @@
     display:flex;
     justify-content: space-between;
     align-items: center;
+    background-color: rgb(243, 49, 217);
 }
 .cartão{
     width: 260px;
@@ -14,4 +15,30 @@
 }
 .cartão-imagens{
     width: 100%;
+}
+ody{
+    display: flex;
+    flex-direction: column;
+    min-height: 10vh;
+    background-color: blue;
+}
+main{
+    flex: 1;
+}
+.cabeçalho-link{
+    color:aqua;
+    text-decoration: none;
+}
+hit{
+    color:black;
+}
+footer{
+    background-color: aquamarine;
+    padding: 15px 25px;
+    color:black;
+}
+.cartão-interno{
+    position: absolute;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px;
 }
