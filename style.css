@@ -24,6 +24,10 @@ ody{
 }
 main{
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: blueviolet;
 }
 .cabeçalho-link{
     color:aqua;
@@ -38,7 +42,20 @@ footer{
     color:black;
 }
 .cartão-interno{
+    position: relative;
+    transition: transform 0.8;
+    transform-style: preserve-3d;
+}
+.cartão-frente, .cartao-verso{
     position: absolute;
     border-radius: 12px;
-    box-shadow: 0 6px 12px;
+    box-shadow: 0 6px 12px rgb(209, 54, 139)
+    backface-visibility: hidden;
 }
+.cartão-verso{angle
+    transform: rotateY(180deg);
+}
+.cartão-hover .cartao-interno{
+    transform: rotateY(180deg);
+}
+    transform: rotateY(180deg);
