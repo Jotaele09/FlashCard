@@ -33,8 +33,9 @@ main{
     color:aqua;
     text-decoration: none;
 }
-hit{
+h1{
     color:black;
+    font-size: 24px;
 }
 footer{
     background-color: aquamarine;
